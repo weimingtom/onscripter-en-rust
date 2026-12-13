@@ -4,6 +4,15 @@
 ## Ref
 * https://github.com/weimingtom/onscripter_en_fork2/tree/v5
 
+## How to build and run in Windows 11
+* cargo --version
+* cargo 1.100.1 (3acc79c0c 2026-11-05)
+* rustc --version
+* rustc 1.100.1 (20ddd0171 2026-11-25)
+* cargo build
+* target\debug\onscripter.exe onscripter_jp_test
+* cargo clean
+
 # ONScripter-EN — Rust port
 
 A Rust re-implementation of **ONScripter-EN 2.5** (`onscripter_en_fork2-5`, the
