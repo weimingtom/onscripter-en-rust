@@ -1,0 +1,1 @@
+target\debug\onscripter.exe onscripter_jp_test
